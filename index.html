@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Meeting Cost</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div id="view-main">
+    <header class="app-header">
+      <h1>Meeting Cost</h1>
+      <button id="btn-settings" class="btn-text">Ustawienia</button>
+    </header>
+
+    <div id="roles-container"></div>
+
+    <p id="total-rate-preview" class="total-rate"></p>
+
+    <div class="sticky-bottom">
+      <button id="btn-start" class="btn-primary" disabled>Start</button>
+    </div>
+  </div>
+
+  <div id="view-active" hidden>
+    <div class="active-header">
+      <span id="meeting-participants" class="meeting-meta"></span>
+      <span id="meeting-rate" class="meeting-meta"></span>
+    </div>
+
+    <div class="cost-display">
+      <div id="meeting-cost" class="cost-number"></div>
+      <div id="meeting-elapsed" class="elapsed-time"></div>
+    </div>
+
+    <div class="active-controls">
+      <button id="btn-pause-resume" class="btn-secondary">Pauza</button>
+      <button id="btn-reset" class="btn-danger">Reset</button>
+    </div>
+  </div>
+
+  <div id="view-settings" hidden>
+    <header class="app-header">
+      <h2>Ustawienia</h2>
+    </header>
+
+    <div id="settings-roles"></div>
+
+    <div class="settings-group">
+      <label for="settings-currency">Waluta</label>
+      <select id="settings-currency">
+        <option value="PLN">PLN</option>
+        <option value="EUR">EUR</option>
+        <option value="USD">USD</option>
+      </select>
+    </div>
+
+    <div class="settings-actions">
+      <button id="btn-settings-save" class="btn-primary">Zapisz</button>
+      <button id="btn-settings-cancel" class="btn-secondary">Anuluj</button>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
